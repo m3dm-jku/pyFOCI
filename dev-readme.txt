@@ -50,6 +50,8 @@ Check the formatting of https://github.com/m3dm-jku/pyFOCI/blob/main/CHANGELOG.m
 Releasing:
 ==========
 
+Merge any Dependabot requests that cannot be tested locally.
+
 Select a version like `0.1.2`, following [Semantic Versioning](https://semver.org/).
 
 Update the changelog, commit with "Release 0.1.2".
