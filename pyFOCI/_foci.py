@@ -508,6 +508,8 @@ class FOCISelector(SelectorMixin, BaseEstimator):
         - "ct_foci": the continuous-target ("ct") form of the
           Azadkia–Chatterjee estimator, derived by Fuchs (2024).
 
+        The method does not influence the selection, only the score normalization.
+
     standardize : {"normalize", None}, default="normalize"
         If "normalize", each column of X is standardized to zero mean and unit
         variance before computing nearest neighbors. If None, X is used as-is.
