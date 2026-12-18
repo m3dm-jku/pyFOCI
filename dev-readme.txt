@@ -43,7 +43,7 @@ printf 'Fast-forwarding main to dev: '; git merge-base --is-ancestor main dev &&
 
 git push origin main:main
 # This does not change the published documentation.
-# By this push, The GitHub repo setting "Automatically delete head branches"
+# By this push, the GitHub repo setting "Automatically delete head branches"
 # deletes the dev branch in the pull request, for easier creation of the next pull request from dev.
 
 Check the formatting of https://github.com/m3dm-jku/pyFOCI/blob/main/CHANGELOG.md
