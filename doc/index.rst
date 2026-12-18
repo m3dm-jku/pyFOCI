@@ -32,15 +32,15 @@ provides the feature selection algorithm "Feature Ordering by Conditional Indepe
 
         How to install `pyFOCI`.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: quick_start
-            :ref-type: ref
-            :click-parent:
-            :color: secondary
-            :expand:
+            .. button-ref:: quick_start
+                :ref-type: ref
+                :click-parent:
+                :color: secondary
+                :expand:
 
-            To the installation guideline
+                To the installation guideline
 
     .. grid-item-card::  User guide
         :img-top: _static/img/index_user_guide.svg
@@ -49,15 +49,15 @@ provides the feature selection algorithm "Feature Ordering by Conditional Indepe
 
         The user guide gives background information about the key concepts of FOCI.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: user_guide
-            :ref-type: ref
-            :click-parent:
-            :color: secondary
-            :expand:
+            .. button-ref:: user_guide
+                :ref-type: ref
+                :click-parent:
+                :color: secondary
+                :expand:
 
-            To the user guide
+                To the user guide
 
     .. grid-item-card::  API reference
         :img-top: _static/img/index_api.svg
@@ -67,15 +67,15 @@ provides the feature selection algorithm "Feature Ordering by Conditional Indepe
         The API reference contains a systematic description of the `pyFOCI` programming interface:
         All available classes, methods and parameters.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: api
-            :ref-type: ref
-            :click-parent:
-            :color: secondary
-            :expand:
+            .. button-ref:: api
+                :ref-type: ref
+                :click-parent:
+                :color: secondary
+                :expand:
 
-            To the reference guide
+                To the reference guide
 
     .. grid-item-card::  Examples
         :img-top: _static/img/index_examples.svg
@@ -84,15 +84,15 @@ provides the feature selection algorithm "Feature Ordering by Conditional Indepe
 
         The examples showcase  `pyFOCI` in action. Look at result diagrams and see the corresponding source.
 
-        +++
+        .. card-footer::
 
-        .. button-ref:: general_examples
-            :ref-type: ref
-            :click-parent:
-            :color: secondary
-            :expand:
+            .. button-ref:: general_examples
+                :ref-type: ref
+                :click-parent:
+                :color: secondary
+                :expand:
 
-            To the gallery of examples
+                To the gallery of examples
 
 
 .. toctree::
