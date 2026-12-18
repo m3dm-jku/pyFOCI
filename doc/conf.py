@@ -112,7 +112,6 @@ sphinx_gallery_conf = {
     "backreferences_dir": os.path.join("generated"),
     "examples_dirs": ["../examples"],
     "gallery_dirs": ["auto_examples"],
-    "reference_url": {"pyFOCI": None},
     # Define the example order. Every example file must be listed here
     # (or use "*" as a wildcard to collect the rest).
     "within_subsection_order": ExplicitOrder(
