@@ -6,6 +6,8 @@ Testing and merging:
 
 # To update "latest", e.g. on a new Python release:
 pixi update
+# Check the Python version.
+pixi run -e latest python --version
 
 pixi run -e lint lint
 
