@@ -108,6 +108,8 @@ Our implementation provides two selection scoring methods via the ``method`` par
      T_n(y,\textbf{Z}) =
      1-\frac{3}{n^2-1}\sum_{i=1}^n|R_i-R_{N(i)}|+\frac{3}{n^2-1}\left(\sum_{i=1}^n R_{N(i)} + \sum_{i=1}^n R_i - n(n+1)\right).
 
+Both scoring methods yield the same selection. For the effect on score normalization, see :ref:`average_vs_max_ranking`.
+
 The selection works as follows:
 
 1. **Initial Step**: The algorithm searches for the single feature :math:`j` that maximizes the selection score on :math:`\{j\}`. If this initial score is less than or equal to the specified ``min_delta``, selection terminates immediately with zero features selected.
