@@ -8,6 +8,7 @@ Testing and merging:
 pixi update
 # Check the Python version.
 pixi run -e latest python --version
+# Add new Python versions to the classifiers in pyproject.toml.
 
 pixi run -e lint lint
 
