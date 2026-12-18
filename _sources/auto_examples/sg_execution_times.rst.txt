@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:52.145** total execution time for 7 files **from auto_examples**:
+**00:51.561** total execution time for 7 files **from auto_examples**:
 
 .. container::
 
@@ -33,23 +33,23 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_average_vs_max.py` (``plot_FOCISelector_average_vs_max.py``)
-     - 00:14.389
+     - 00:13.897
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_first_speed_and_order.py` (``plot_FOCISelector_first_speed_and_order.py``)
-     - 00:12.199
+     - 00:12.459
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_comparison.py` (``plot_FOCISelector_comparison.py``)
-     - 00:09.210
+     - 00:08.867
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_bike_sharing.py` (``plot_FOCISelector_bike_sharing.py``)
-     - 00:08.079
+     - 00:07.674
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_NN_tie_breaking.py` (``plot_FOCISelector_NN_tie_breaking.py``)
-     - 00:05.327
+     - 00:05.504
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_methods.py` (``plot_FOCISelector_methods.py``)
-     - 00:02.083
+     - 00:02.248
      - 0.0
    * - :ref:`sphx_glr_auto_examples_plot_FOCISelector_progression.py` (``plot_FOCISelector_progression.py``)
-     - 00:00.858
+     - 00:00.912
      - 0.0
